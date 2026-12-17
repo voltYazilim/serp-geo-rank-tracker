@@ -1,4 +1,7 @@
 __pycache__/
-*.pyc
+*.py[cod]
+build/
+dist/
+*.egg-info/
 .env
 results.json

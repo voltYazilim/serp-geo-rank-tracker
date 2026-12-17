@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "serp-geo-rank-tracker"
+version = "1.0.0"
+description = "Zero-dependency multi-country localized SEO, hreflang, redirect, and regional price verifier over geo-targeted residential proxies."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{name = "Volt Yazilim", email = "support@hasproxy.com"}]
+keywords = [
+  "seo",
+  "serp",
+  "geo-targeting",
+  "hreflang",
+  "price-monitoring",
+  "residential-proxy",
+  "proxy",
+  "localization",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Internet :: Proxy Servers",
+]
+
+[project.optional-dependencies]
+socks = ["requests>=2.31", "PySocks>=1.7"]
+
+[project.scripts]
+serp-geo-check = "serp_geo_rank_tracker.cli:main"
+
+[project.urls]
+Homepage = "https://hasproxy.com/en/use-cases/serp-seo-tracking"
+Repository = "https://github.com/voltYazilim/serp-geo-rank-tracker"
+"Price Monitoring Guide" = "https://hasproxy.com/en/use-cases/e-commerce-price-monitoring"
+"IP Lookup Tool" = "https://hasproxy.com/en/tools/ip-lookup"
+"Geo-Targeting Docs" = "https://hasproxy.com/en/blog/geo-targeting-country-city-asn-proxies"
